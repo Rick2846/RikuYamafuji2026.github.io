@@ -1,0 +1,1 @@
+# RikuYamafuji2026.github.io
